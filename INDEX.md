@@ -15,7 +15,7 @@ Goal: Any agent can act as the right account for one command without changing gl
 - keys: GITHUB_TOKEN
 - tools: gh, git, bash
 - tested with: claude-opus-5-5
-- checks: L1 executed · 3/3 via gh-cli · reliability 2/4
+- checks: L2 test-verified · 3/3 via gh-cli · reliability 8/10
 
 ### branch-protection 1.0.0
 
@@ -27,7 +27,7 @@ Goal: Nobody (agents included) can push straight to main or force-push over hist
 - keys: GITHUB_TOKEN
 - tools: gh
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 2/2 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 2/2 via gh-cli · reliability 9/9
 
 ### clean-leaked-secrets-history 1.0.0
 
@@ -38,7 +38,7 @@ Goal: The secret value exists nowhere in the repo's reachable history, and the o
 - keys: none
 - tools: git, gitleaks, git-filter-repo (pip)
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 2/2 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 2/2 via gh-cli · reliability 9/9
 
 ### commit-hygiene 1.0.0
 
@@ -48,7 +48,7 @@ Commit rules for every repo: author and committer = Waleed only, no Co-Authored-
 - keys: none
 - tools: git, bash
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 2/2 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 2/2 via gh-cli · reliability 9/9
 
 ### fork-pr-flow 1.0.0
 
@@ -60,7 +60,7 @@ Goal: A teammate contributes code without write access to main and without any p
 - keys: GITHUB_TOKEN
 - tools: gh, git
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 1/1 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 1/1 via gh-cli · reliability 9/9
 
 ### github-pages 1.0.0
 
@@ -72,7 +72,7 @@ Goal: A static demo or docs site live at <user>.github.io/<repo> (or a custom do
 - keys: GITHUB_TOKEN
 - tools: gh, curl
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 2/2 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 2/2 via gh-cli · reliability 9/9
 
 ### releases-signed-assets 1.0.0
 
@@ -84,5 +84,5 @@ Goal: Users (and installers) can verify that a downloaded asset is exactly what 
 - keys: GITHUB_TOKEN
 - tools: gh, git, shasum, gpg (optional), cosign (optional)
 - tested with: claude-opus-5-5
-- checks: L2 test-verified · 1/1 via gh-cli · reliability 3/3
+- checks: L2 test-verified · 1/1 via gh-cli · reliability 9/9
 <!-- lp:generated:end -->
