@@ -1,0 +1,9 @@
+id: github-ops-public
+title: "GitHub ops (public packs)"
+category: agents-ai
+category_title: "Agents & AI"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the github-ops space: 7 complete public packs."
+license: MIT
+env: [GITHUB_TOKEN]

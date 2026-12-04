@@ -1,0 +1,51 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.35
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:19:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_54734494d9",
+        "secs": 0.51
+      },
+      {
+        "at": "2026-12-04T00:19:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_8110a5560d",
+        "secs": 0.23
+      },
+      {
+        "at": "2026-12-04T10:13:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_79af653e5a",
+        "secs": 0.31
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 3,
+      "total": 3
+    },
+    "route": "gh-cli",
+    "run": "r_79af653e5a",
+    "secs": 0.31,
+    "total": 2
+  }
+}

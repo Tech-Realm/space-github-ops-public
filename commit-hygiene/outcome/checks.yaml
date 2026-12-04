@@ -1,0 +1,9 @@
+checks:
+  - name: hook-rejects-attribution
+    run: "f=$(mktemp); printf 'Fix bug\\n\\nCo-authored-by: Bot <bot@example.com>\\n' > $f; bash code/commit-msg $f 2>/dev/null; r1=$?; printf 'Fix bug\\n' > $f; bash code/commit-msg $f; r2=$?; echo \"$r1 $r2\""
+    expect_stdout: "1 0"
+  - name: scripts-parse
+    run: "bash -n code/safe_push.sh && echo ok"
+    expect_stdout: "ok"
+rubric:
+  - "`git log --format='%an %cn %(trailers)'` shows Waleed only and no trailers."
