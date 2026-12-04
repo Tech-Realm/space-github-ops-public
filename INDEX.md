@@ -31,7 +31,6 @@ Goal: Nobody (agents included) can push straight to main or force-push over hist
 
 ### clean-leaked-secrets-history 1.0.0
 
-A secret got committed: stop pushing, remove it from the tree and from history (orphan commit for not-yet-shared repos, git filter-repo --replace-text otherwise), verify with gitleaks, force-push only with OK; rotation is Waleed's call.
 
 Goal: The secret value exists nowhere in the repo's reachable history, and the owner knows exactly what leaked and where.
 
