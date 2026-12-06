@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.41
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:19:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_f576a84691",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T00:19:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_cc5f5c0715",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T10:13:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_47500733c2",
+        "secs": 0.36
+      },
+      {
+        "at": "2026-12-04T17:58:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_cb99fe1137",
+        "secs": 0.21
+      },
+      {
+        "at": "2026-12-04T17:58:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_42e11d1dbc",
+        "secs": 0.47
+      },
+      {
+        "at": "2026-12-04T17:58:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_1e9288d89f",
+        "secs": 0.24
+      },
+      {
+        "at": "2026-12-04T18:10:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_3c7b80123c",
+        "secs": 1.03
+      },
+      {
+        "at": "2026-12-04T18:10:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_bc82b474ef",
+        "secs": 0.51
+      },
+      {
+        "at": "2026-12-04T18:10:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_207e347507",
+        "secs": 0.65
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "gh-cli",
+    "run": "r_207e347507",
+    "secs": 0.65,
+    "total": 1
+  }
+}

@@ -1,0 +1,31 @@
+name: fork-pr-flow
+version: 1.0.0
+category: agents-ai
+summary: "Outside developer flow: contributor gets READ on a private org repo, works in a fork, opens PRs; the owner reviews and merges; fork-PR CI and a staging deploy of the latest PR without exposing secrets."
+needs:
+  env: [GITHUB_TOKEN]
+  tools: [gh, git]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own spec and code."
+status: tested
+proven: true
+public_candidate: true
+routes:
+  - id: gh-cli
+    cost: free
+    needs: {env: [GITHUB_TOKEN], tools: [gh, git]}
+    description: "gh / git with the account token via env (code/ scripts); GitHub free plan"
+    note: "tier: self-hosted; cost: free (GitHub free plan)"
+level: L2
+outcome_id: "fork-pr-flow"
+outcome: "Outside developer flow: contributor gets READ on a private org repo, works in a fork, opens PRs; the owner reviews and merges; fork-PR CI and a staging deploy of the latest PR without exposing secrets."
+inputs: "see spec/SPEC.md Steps"
+tools: "gh, git"
+compute: hosted
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: none
+authored_by: agent:content

@@ -1,0 +1,132 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.45
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:19:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_54734494d9",
+        "secs": 0.51
+      },
+      {
+        "at": "2026-12-04T00:19:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_8110a5560d",
+        "secs": 0.23
+      },
+      {
+        "at": "2026-12-04T10:13:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_79af653e5a",
+        "secs": 0.31
+      },
+      {
+        "at": "2026-12-04T17:58:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_ef5b1e85f6",
+        "secs": 0.53
+      },
+      {
+        "at": "2026-12-04T17:58:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_e204f38e8b",
+        "secs": 0.33
+      },
+      {
+        "at": "2026-12-04T17:58:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_e1033b4c66",
+        "secs": 0.32
+      },
+      {
+        "at": "2026-12-04T18:10:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_5c3024e4ba",
+        "secs": 0.96
+      },
+      {
+        "at": "2026-12-04T18:10:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_d88c3c770f",
+        "secs": 0.65
+      },
+      {
+        "at": "2026-12-04T18:10:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_177de34820",
+        "secs": 0.37
+      },
+      {
+        "at": "2026-12-06T14:54:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "gh-cli",
+        "run": "r_aff239a42f",
+        "secs": 0.53
+      },
+      {
+        "at": "2026-12-06T14:55:46",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "gh-cli",
+        "run": "r_78405d42fb",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-06T14:55:51",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_8c6304b03e",
+        "secs": 0.53
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 10,
+      "total": 12
+    },
+    "route": "gh-cli",
+    "run": "r_8c6304b03e",
+    "secs": 0.53,
+    "total": 2
+  }
+}

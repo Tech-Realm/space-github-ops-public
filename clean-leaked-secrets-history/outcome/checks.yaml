@@ -1,0 +1,9 @@
+checks:
+  - name: orphan-reset-removes-secret
+    run: "bash code/selftest.sh"
+    expect_stdout: "history clean"
+  - name: gitleaks-present
+    run: "gitleaks version"
+    expect_regex: "\\d+\\.\\d+"
+rubric:
+  - "gitleaks on the full history is clean; the owner was told which key leaked (masked) and decided on rotation."

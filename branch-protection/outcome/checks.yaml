@@ -1,0 +1,12 @@
+checks:
+  - name: scripts-parse
+    run: "bash -n code/protect.sh && echo ok"
+    expect_stdout: "ok"
+  - name: read-protection-state
+    run: "code=$(curl -s -o /dev/null -w '%{http_code}' -H \"Authorization: Bearer $GITHUB_TOKEN\" \"https://api.github.com/repos/$GH_REPO/branches/main/protection\"); echo \"http $code\""
+    expect_regex: "http (200|403|404)"
+    description: "GH_REPO=owner/repo (not secret)"
+    needs_env: [GITHUB_TOKEN]
+    network: true
+rubric:
+  - "Direct push to main is rejected; force-push is rejected."

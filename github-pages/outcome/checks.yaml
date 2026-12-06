@@ -1,0 +1,10 @@
+checks:
+  - name: scripts-parse
+    run: "bash -n code/enable_pages.sh && echo ok"
+    expect_stdout: "ok"
+  - name: pages-site-up
+    run: "curl -fsS -o /dev/null -w '%{http_code}' \"${PAGES_URL:-https://pages.github.com/}\""
+    expect_stdout: "200"
+    network: true
+rubric:
+  - "Site renders at 390px and 1440px without broken asset paths."

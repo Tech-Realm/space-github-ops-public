@@ -1,0 +1,31 @@
+name: commit-hygiene
+version: 1.0.0
+category: agents-ai
+summary: "Commit rules for every repo: author and committer = the owner only, no Co-Authored-By/AI attribution lines, plain messages, rebase onto origin before pushing; enforced by a commit-msg hook and a safe-push script."
+needs:
+  env: []
+  tools: [git, bash]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own spec and code."
+status: tested
+proven: true
+public_candidate: true
+routes:
+  - id: gh-cli
+    cost: free
+    needs: {env: [], tools: [gh, git]}
+    description: "gh / git with the account token via env (code/ scripts); GitHub free plan"
+    note: "tier: self-hosted; cost: free (GitHub free plan)"
+level: L2
+outcome_id: "commit-hygiene"
+outcome: "Commit rules for every repo: author and committer = the owner only, no Co-Authored-By/AI attribution lines, plain messages, rebase onto origin before pushing; enforced by a commit-msg hook and a safe-push script."
+inputs: "see spec/SPEC.md Steps"
+tools: "git, bash"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: gh-cli
+authored_by: agent:content

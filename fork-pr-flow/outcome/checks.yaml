@@ -1,0 +1,6 @@
+checks:
+  - name: scripts-parse
+    run: "bash -n code/invite_read.sh && echo ok"
+    expect_stdout: "ok"
+rubric:
+  - "Contributor has READ only; PRs come from the fork; staging shows the PR; no production secret reachable from staging."

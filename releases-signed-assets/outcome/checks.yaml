@@ -1,0 +1,6 @@
+checks:
+  - name: sums-roundtrip
+    run: "d=$(mktemp -d) && printf 'a' > $d/app.zip && printf 'b' > $d/app.dmg && bash code/make_sums.sh $d"
+    expect_regex: "sums ok \\(2 files\\)"
+rubric:
+  - "Release page lists assets + SHA256SUMS; a fresh download verifies."
